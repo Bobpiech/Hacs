@@ -60,7 +60,7 @@ jobs:
     name: With HACS Action
     steps:
       - name: HACS validation
-        uses: hacs/action@83dfb84b7a5aa11ce18ba20049f3a7a8b99c24b3 # main
+        uses: hacs/action@885037da508419fd08c13515967aec868dfdee2d # main
         with:
           category: integration
 
